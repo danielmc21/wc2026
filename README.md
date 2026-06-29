@@ -4,10 +4,10 @@ This project is a beginner-friendly probability and statistics case study.
 
 The objective is to predict the 2026 FIFA World Cup winner starting from the Round of 32. The notebook uses:
 
-- Historical FIFA World Cup match results from 1930 to 2022
-- FIFA ranking data
+- Kaggle dataset Historical FIFA World Cup match results from 1930 to 2022
+- Kaggle dataset FIFA ranking data
 - Manually entered 2026 group-stage performance
-- A simple probability formula
+- Simple probability
 - Monte Carlo simulation
 
 This is not intended to be a professional betting model. It is an educational project designed to explain how probability and simulation can be applied to a real-world sports problem.
@@ -43,23 +43,12 @@ Then, for any match between Team A and Team B:
 Probability Team A wins = Team A score / (Team A score + Team B score)
 ```
 
-This simple formula is easy to explain and works well for a probability lecture.
-
-## Main concepts covered
-
-- Loading CSV files with pandas
-- Cleaning and transforming data
-- Creating team-level statistics
-- Calculating win rates
-- Turning scores into probabilities
-- Predicting a knockout bracket
-- Running a Monte Carlo simulation
-- Visualizing champion probabilities
+This is a simple application of probability but helps to viualize how these models work.
 
 ## How to run locally
 
 1. Clone or download this repository.
-2. Create a virtual environment if you want.
+2. Create a virtual environment if you need.
 3. Install the required packages:
 
 ```bash
